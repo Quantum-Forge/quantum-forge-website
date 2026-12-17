@@ -78,7 +78,7 @@
                 <div class="row clearfix">
 
                     <div class="col-lg-8 col-md-12 col-sm-12">
-                        <div class="copyright">Copyright ©<script async="" src="https://www.google-analytics.com/analytics.js"></script><script>document.write(new Date().getFullYear());</script> All rights reserved | Developed by <a href="#" target="_blank">Quantum Forge</a></div>
+                        <div class="copyright">Copyright © {{ date('Y') }} All rights reserved | Developed by <a href="#" target="_blank">Quantum Forge</a></div>
                     </div>
 
                     <div class="col-lg-4 col-md-12 col-sm-12">

@@ -1,15 +1,23 @@
 (function($) {
 	
 	"use strict";
-	
-	//Hide Loading Box (Preloader)
+
 	function handlePreloader() {
-		if($('.loading-area').length){
-			$('.loading-area').delay(2000).fadeOut(1000);
+		var el = $('.loading-area');
+		if (!el.length) {
+			return;
 		}
+		el.fadeOut(400, function () {
+			el.remove();
+		});
+	}
+
+	if (document.readyState === 'complete') {
+		handlePreloader();
+	} else {
+		$(window).on('load', handlePreloader);
 	}
 	
-
 	//Update Header Style and Scroll to Top
 	function headerStyle() {
 		if($('.main-header').length){
@@ -119,8 +127,6 @@
 	//Mobile Nav Hide Show
 	if($('.mobile-menu').length){
 		
-		$('.mobile-menu .menu-box').mCustomScrollbar();
-		
 		var mobileMenuContent = $('.main-header .nav-outer .main-menu').html();
 		$('.mobile-menu .menu-box .menu-outer').append(mobileMenuContent);
 		$('.sticky-header .main-menu').append(mobileMenuContent);
@@ -149,42 +155,6 @@
 		
 		
 	}
-	
-	
-	
-	//Custom Seclect Box
-	if($('.custom-select-box').length){
-		$('.custom-select-box').selectmenu().selectmenu('menuWidget').addClass('overflow');
-	}
-	
-	
-	
-	//Parallax Scene for Icons
-	if($('.parallax-scene-1').length){
-		var scene = $('.parallax-scene-1').get(0);
-		var parallaxInstance = new Parallax(scene);
-	}
-	if($('.parallax-scene-2').length){
-		var scene = $('.parallax-scene-2').get(0);
-		var parallaxInstance = new Parallax(scene);
-	}
-	if($('.parallax-scene-3').length){
-		var scene = $('.parallax-scene-3').get(0);
-		var parallaxInstance = new Parallax(scene);
-	}
-	
-	
-	
-	
-	if($('.paroller').length){
-		$('.paroller').paroller({
-			  factor: 0.2,            // multiplier for scrolling speed and offset, +- values for direction control  
-			  factorLg: 0.4,          // multiplier for scrolling speed and offset if window width is less than 1200px, +- values for direction control  
-			  type: 'foreground',     // background, foreground  
-			  direction: 'horizontal' // vertical, horizontal  
-		});
-	}
-	
 	
 	
 	
@@ -329,26 +299,6 @@
 	
 	
 	
-	//Gallery Filters
-	if($('.filter-list').length){
-		$('.filter-list').mixItUp({});
-	}
-	
-	
-	
-	//LightBox / Fancybox
-	if($('.lightbox-image').length) {
-		$('.lightbox-image').fancybox({
-			openEffect  : 'fade',
-			closeEffect : 'fade',
-			helpers : {
-				media : {}
-			}
-		});
-	}
-	
-
-	
 	//Contact Form Validation
 	if($('#contact-form').length){
 		$('#contact-form').validate({
@@ -383,21 +333,6 @@
 	
 	
 	
-	// Elements Animation
-	if($('.wow').length){
-		var wow = new WOW(
-		  {
-			boxClass:     'wow',      // animated element css class (default is wow)
-			animateClass: 'animated', // animation css class (default is animated)
-			offset:       0,          // distance to the element when triggering the animation (default is 0)
-			mobile:       true,       // trigger animations on mobile devices (default is true)
-			live:         true       // act on asynchronously loaded content (default is true)
-		  }
-		);
-		wow.init();
-	}
-
-
 	/*-------------------------
         Contact Form 'Konsultasi Gratis'
     ---------------------------*/
@@ -434,13 +369,5 @@
 	$(window).on('scroll', function() {
 		headerStyle();
 	});
-	
-/* ==========================================================================
-   When document is loading, do
-   ========================================================================== */
-	
-	$(window).on('load', function() {
-		handlePreloader();
-	});	
 
 })(window.jQuery);

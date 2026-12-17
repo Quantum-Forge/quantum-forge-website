@@ -2,7 +2,7 @@
 
 @section('content')
 <!-- Service Banner Section -->
-	<div class="service-banner-section" data-bg-image="images/background/intro-2.png">
+	<div class="service-banner-section" style="background-image:url('{{ asset('images/background/intro-2.png') }}')">
 		<div class="auto-container">
 			<div class="content-box">
 				<h2>Pemimpin <span>Software House</span> di <span>Indonesia</span></h2>

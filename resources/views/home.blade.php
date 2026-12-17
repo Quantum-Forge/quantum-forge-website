@@ -1,8 +1,12 @@
 @extends('layouts.app')
 
+@push('head')
+<link rel="preload" as="image" href="{{ asset('images/background/intro-1.png') }}" fetchpriority="high">
+@endpush
+
 @section('content')
 <!-- Service Banner Section -->
-<section class="service-banner-section" data-bg-image="{{ asset('images/background/intro-1.png') }}">
+<section class="service-banner-section" style="background-image:url('{{ asset('images/background/intro-1.png') }}')">
     <div class="auto-container">
 			<div class="content-box">
 				<h2>Apakah <span>Kamu</span> Mencari <span>Software House</span> ?</h2>
@@ -15,7 +19,7 @@
 
 
 	<!-- CTA Section Start -->
-	<div class="cta-section" data-bg-image="{{ asset('images/background/cta-bg.png') }}">
+	<div class="cta-section" style="background-image:url('{{ asset('images/background/cta-bg.png') }}')">
 		<div class="auto-container">
 			<div class="row align-items-center">
 				<div class="col-lg-7">

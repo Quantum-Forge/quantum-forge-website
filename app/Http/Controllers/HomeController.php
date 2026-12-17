@@ -3,29 +3,20 @@
 namespace App\Http\Controllers;
 
 use App\Models\Article;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 
 class HomeController extends Controller
 {
-    public function index(Request $request)
+    public function index()
     {
-        $newsQuery = Article::query()
+        $newsArticles = Article::query()
             ->whereNotNull('image_url')
-            ->where('image_url', '!=', '');
-
-        if (Schema::hasColumn('articles', 'published_at')) {
-            $newsQuery->orderByDesc('published_at');
-        }
-
-        $newsQuery->orderByDesc('created_at');
-
-        if (Schema::hasColumn('articles', 'category_id')) {
-            $newsQuery->with('category:id,name');
-        }
-
-        $newsArticles = $newsQuery->take(3)->get();
+            ->where('image_url', '!=', '')
+            ->with('category:id,name')
+            ->orderByDesc('published_at')
+            ->orderByDesc('created_at')
+            ->take(3)
+            ->get();
 
         foreach ($newsArticles as $article) {
             $rawImageUrl = (string) ($article->image_url ?? '');
@@ -38,12 +29,7 @@ class HomeController extends Controller
                 $imageSrc = asset('storage/' . ltrim($rawImageUrl, '/'));
             }
 
-            $categoryLabel = '';
-            if (Schema::hasColumn('articles', 'category_id')) {
-                $categoryLabel = (string) ($article->category->name ?? '');
-            } elseif (Schema::hasColumn('articles', 'category')) {
-                $categoryLabel = (string) ($article->getAttributeValue('category') ?? '');
-            }
+            $categoryLabel = (string) ($article->category->name ?? '');
 
             if ($categoryLabel === '') {
                 $categoryLabel = 'Uncategorized';

@@ -53,17 +53,6 @@
 }
 
 @font-face {
-  font-family: "icofont";
-  src: url("../fonts/icofont.eot");
-  src: url("../fonts/icofont.eot?#iefix") format("embedded-opentype"),
-       url("../fonts/icofont.woff") format("woff"),
-       url("../fonts/icofont.ttf") format("truetype"),
-       url("../fonts/icofont.svg#icofont") format("svg");
-  font-weight: 400;
-  font-style: normal;
-}
-
-@font-face {
   font-family: "simple-line-icons";
   src: url("../fonts/simple-Line-Icons.eot");
   src: url("../fonts/simple-Line-Icons.eot?#iefix") format("embedded-opentype"),
@@ -566,12 +555,12 @@ img{
 	position:absolute;
 	left:0px;
 	top:2px;
-	content:'\eed6';
+	content:'\f00c';
 	color:#1A73E8;
-	font-size:24px;
-	font-weight:400;
+	font-size:16px;
+	font-weight:900;
 	display:block;
-	font-family: IcoFont!important;
+	font-family: "Font Awesome 5 Free" !important;
 }
 
 /***

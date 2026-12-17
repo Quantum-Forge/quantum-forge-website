@@ -35,11 +35,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#1A73E8">
     <meta name="msapplication-TileColor" content="#1A73E8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Stylesheets -->
     @vite(['resources/css/app.css'])
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Fonts: only weights the theme uses -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    @stack('head')
 
     <!-- Favicon -->
     <link rel="shortcut icon" href="{{ asset('images/favicon.png') }}" type="image/x-icon">
@@ -78,8 +81,11 @@
 
 @include('partials.searchPopup')
 
-<!-- Scripts -->
-@vite(['resources/js/app.js'])
+<script src="{{ asset('js/jquery.js') }}" defer></script>
+<script src="{{ asset('js/jquery.easing.min.js') }}" defer></script>
+<script src="{{ asset('js/owl.js') }}" defer></script>
+<script src="{{ asset('js/validate.js') }}" defer></script>
+<script src="{{ asset('js/script.js') }}?v=20261217b" defer></script>
 
 </body>
 </html>

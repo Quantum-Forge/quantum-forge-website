@@ -2,16 +2,58 @@
 @import '../../public/css/bootstrap.min.css';
 @import '../../public/css/animate.css';
 @import '../../public/css/owl.css';
-@import '../../public/css/elegenticon.css';
 @import '../../public/css/linearicons.css';
-@import '../../public/css/jquery-ui.css';
 @import '../../public/css/animation.css';
-@import '../../public/css/icofont.min.css';
 @import '../../public/css/themify-icons.css';
 @import '../../public/css/simple-line-icons.css';
 @import '../../public/css/fontawesome.min.css';
-@import '../../public/css/jquery.fancybox.min.css';
-@import '../../public/css/jquery.mCustomScrollbar.min.css';
 /* Import legacy site styles so they are served via Vite */
 @import '../../public/css/main.css';
 @import '../../public/css/responsive.css';
+
+/* ponytail: few IcoFont names mapped onto Font Awesome so the 645KB icon font stays off the page.
+   Upgrade path: rename these classes to fa-* in the templates and delete this block. */
+.icofont-envelope:before,
+.icofont-phone:before,
+.icofont-clock-time:before,
+.icofont-search:before,
+.icofont-plus:before,
+.icofont-minus:before,
+.icofont-quote-left:before,
+.icofont-quote-right:before,
+.icofont-thin-left:before,
+.icofont-thin-right:before,
+.icofont-arrow-up:before,
+.icofont-brand-nexus:before {
+	font-family: "Font Awesome 5 Free" !important;
+	font-weight: 900;
+	font-style: normal;
+	display: inline-block;
+	line-height: 1;
+}
+
+.icofont-whatsapp:before,
+.icofont-instagram:before,
+.icofont-linkedin:before {
+	font-family: "Font Awesome 5 Brands" !important;
+	font-weight: 400;
+	font-style: normal;
+	display: inline-block;
+	line-height: 1;
+}
+
+.icofont-envelope:before { content: "\f0e0"; }
+.icofont-phone:before { content: "\f095"; }
+.icofont-clock-time:before { content: "\f017"; }
+.icofont-search:before { content: "\f002"; }
+.icofont-plus:before { content: "\f067"; }
+.icofont-minus:before { content: "\f068"; }
+.icofont-quote-left:before { content: "\f10d"; }
+.icofont-quote-right:before { content: "\f10e"; }
+.icofont-thin-left:before { content: "\f104"; }
+.icofont-thin-right:before { content: "\f105"; }
+.icofont-arrow-up:before { content: "\f062"; }
+.icofont-brand-nexus:before { content: "\f00d"; }
+.icofont-whatsapp:before { content: "\f232"; }
+.icofont-instagram:before { content: "\f16d"; }
+.icofont-linkedin:before { content: "\f08c"; }

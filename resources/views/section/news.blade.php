@@ -19,7 +19,7 @@
                                     <div class="image-column col-lg-6 col-md-6 col-sm-12">
                                         <div class="inner-column">
                                             <div class="image">
-                                                <a href="{{ $firstArticle->news_url }}"><img style="width: 390px; height: 390px;" src="{{ $firstArticle->news_image_src }}" alt="{{ $firstArticle->title ?? '' }}" /></a>
+                                                <a href="{{ $firstArticle->news_url }}"><img style="width: 390px; height: 390px;" width="390" height="390" loading="lazy" decoding="async" src="{{ $firstArticle->news_image_src }}" alt="{{ $firstArticle->title ?? '' }}" /></a>
                                             </div>
                                         </div>
                                     </div>
@@ -51,7 +51,7 @@
                                     <div class="image-column col-lg-6 col-md-6 col-sm-12 order-lg-2 order-1">
                                         <div class="inner-column">
                                             <div class="image">
-                                                <a href="{{ $secondArticle->news_url }}"><img style="width: 390px; height: 390px;" src="{{ $secondArticle->news_image_src }}" alt="{{ $secondArticle->title ?? '' }}" /></a>
+                                                <a href="{{ $secondArticle->news_url }}"><img style="width: 390px; height: 390px;" width="390" height="390" loading="lazy" decoding="async" src="{{ $secondArticle->news_image_src }}" alt="{{ $secondArticle->title ?? '' }}" /></a>
                                             </div>
                                         </div>
                                     </div>
@@ -67,7 +67,7 @@
                         <div class="news-block-two">
                             <div class="inner-box">
                                 <div class="image">
-                                    <a href="{{ $thirdArticle->news_url }}"><img style="width: 390px; height: 390px;" src="{{ $thirdArticle->news_image_src }}" alt="{{ $thirdArticle->title ?? '' }}" /></a>
+                                    <a href="{{ $thirdArticle->news_url }}"><img style="width: 390px; height: 390px;" width="390" height="390" loading="lazy" decoding="async" src="{{ $thirdArticle->news_image_src }}" alt="{{ $thirdArticle->title ?? '' }}" /></a>
                                     <div class="arrow"></div>
                                 </div>
                                 <div class="lower-content">

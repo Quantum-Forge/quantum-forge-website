@@ -1,20 +1,4 @@
 {
-  "public/fonts/ElegantIcons.eot": {
-    "file": "assets/ElegantIcons-DAcKoRel.eot",
-    "src": "public/fonts/ElegantIcons.eot"
-  },
-  "public/fonts/ElegantIcons.svg": {
-    "file": "assets/ElegantIcons-BLHFlQ6G.svg",
-    "src": "public/fonts/ElegantIcons.svg"
-  },
-  "public/fonts/ElegantIcons.ttf": {
-    "file": "assets/ElegantIcons-DN4ZM7zy.ttf",
-    "src": "public/fonts/ElegantIcons.ttf"
-  },
-  "public/fonts/ElegantIcons.woff": {
-    "file": "assets/ElegantIcons-DznOoThm.woff",
-    "src": "public/fonts/ElegantIcons.woff"
-  },
   "public/fonts/Linearicons-Free.eot": {
     "file": "assets/Linearicons-Free-oZKath84.eot",
     "src": "public/fonts/Linearicons-Free.eot"
@@ -111,22 +95,6 @@
     "file": "assets/fa-solid-900-DQndEtzL.woff2",
     "src": "public/fonts/fa-solid-900.woff2"
   },
-  "public/fonts/icofont.eot": {
-    "file": "assets/icofont-E6-6zeJF.eot",
-    "src": "public/fonts/icofont.eot"
-  },
-  "public/fonts/icofont.svg": {
-    "file": "assets/icofont-CoEsjlHh.svg",
-    "src": "public/fonts/icofont.svg"
-  },
-  "public/fonts/icofont.ttf": {
-    "file": "assets/icofont-CX842MwY.ttf",
-    "src": "public/fonts/icofont.ttf"
-  },
-  "public/fonts/icofont.woff": {
-    "file": "assets/icofont-CRj9mKsw.woff",
-    "src": "public/fonts/icofont.woff"
-  },
   "public/fonts/simple-Line-Icons.eot": {
     "file": "assets/simple-Line-Icons-CKKl-dGR.eot",
     "src": "public/fonts/simple-Line-Icons.eot"
@@ -168,7 +136,7 @@
     "src": "public/images/icons/waves-shape.png"
   },
   "resources/css/app.css": {
-    "file": "assets/app-lM_UNZ1_.css",
+    "file": "assets/app-BtcXMCsQ.css",
     "src": "resources/css/app.css",
     "isEntry": true
   },
@@ -178,7 +146,7 @@
     "isEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-Couex4q9.js",
+    "file": "assets/app-Bj43h_rG.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true
